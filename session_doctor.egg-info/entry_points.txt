@@ -1,0 +1,2 @@
+[console_scripts]
+session-doctor = session_doctor.cli:main

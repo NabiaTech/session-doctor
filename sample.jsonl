@@ -1,0 +1,4 @@
+{"id": 1, "event": "startup complete", "status": "ok"}
+{"id": 2, "event": "MCP handshake failed", "code": 401}
+{"id": 3, "event": "user login", "user": "troy"}
+{"id": 4, "event": "agent deployed", "agent": "Claude", "status": "success"}
